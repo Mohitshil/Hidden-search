@@ -1,0 +1,51 @@
+*{
+    
+}
+
+body{
+    background-color: #58c9eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+
+.search{
+    position: relative;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+
+.search{
+    width: 0;
+    opacity: 0;
+    transition: width 0.4s ease-in;
+
+}
+
+.container.active .search{
+    width: 200px;
+    opacity: 1;
+    padding: 10px;
+}
+
+.btn{
+    height: 70px;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #f99;
+    color: #fff;
+    border-radius: 5px;
+    box-shadow: 2px 5px 7px rgba(0, 0, 0 , 0.3);            ;
+    
+}
+
+
+
+
